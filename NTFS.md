@@ -1,5 +1,26 @@
 [Home](https://github.com/KangsRecord/FileSystem/wiki/FileSystem-%EC%A0%95%EB%B3%B4)
 ***
+# MFT
+|Entry Number|Entry Name|Description|
+|:-----:|:-----:|-----|
+|0|$MFT|NTFS에서의 모든 파일들의 MFT Entry 정보를 담고 있다.|
+|1|$MFTMirr|$MFT 파일의 일부 백업 데이터를 담고 있다.|
+|2|$LogFile|Meta Data의 트랜잭션 저널 정보를 담고 있다.|
+|3|$Volume|볼륨의 레이블, 식별자, 버전 등의 여러 정보를 담고 있다.|
+|4|$AttrDef|속성의 식별자, 이름, 크기 등의 정보를 담고 있다.|
+|5|.|볼륨의 루트 디렉터리 정보를 담고 있다.|
+|6|$Bitmap|볼륨의 클러스터 할당 정보를 담고 있다.|
+|7|$Boot|볼륨이 부팅 가능할 경우 부트 섹터 정보를 담고 있다.|
+|8|$BadClus|배드 섹터를 가지는 클러스터의 정보를 담고 있다.|
+|9|$Secure|파일의 보안, 접근 제어와 관련된 정보를 담고 있다.|
+|10|$Upcase|모든 유니코드 문자의 대문자|
+|11|$Extend|$ObjID, $Quota, $Reparse points, $UsnJrnl 등의 추가적인 파일의 정보를 기록하기 위해서 사용하는 엔트리|
+|12~15||미래를 위해서 예약된 영역으로 남겨둠|
+|16~||포맷 후 생성되는 파일의 정보를 위해서 사용|
+|-|$ObjID|파일 고유의 ID정보를 담고 있다.|
+|-|$Quota|사용량의 정보를 담고 있다.|
+|-|$Reparse|Reparse Point에 대한 정보를 담고 있다.|
+|-|$UsnJrnl|파일, 디렉터리의 변경 정보를 담고 있다|    
 # Attributes
 |Attribute Value|Attribute Name|Description|
 |:-----:|----|----|
